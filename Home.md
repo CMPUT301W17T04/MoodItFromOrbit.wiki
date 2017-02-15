@@ -4,3 +4,6 @@ Welcome to the MoodItFromOrbit wiki!
 
 ###User Cases
 - [Geolocation and Maps](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/UserCase_GeolocationAndMaps)
+
+###Glossary
+- [Glossary](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Glossary)
