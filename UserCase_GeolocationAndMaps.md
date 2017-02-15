@@ -1,17 +1,66 @@
-***User Cases for Geolocation and Maps***
+##User Cases for Geolocation and Maps
+***
 ####US 06.01.01
-| Name   | getGeolocation |
---- | --- |
-| Participating Actors   | Users      
-| Goals | Add geolocation tag under the mood     
-| Triggers | Request to get current geolocation from implemented API
-| Pre-Condition | On create Mood view, has the checkbox to decide whether get geolocation or not |
-| Post-Condition | if checked, show the geolocation under the mood in mood detail view |
-| Basic Flow | <ol><li>On create mood view, has a clickable checkbox for get geolocation</li>   <li>User clicks the check box</li>   <li>After click create mood, has geolocation displayed on mood detail view</li>|
-| Alternate Flows | <ol><li>On create mood view, has a clickable checkbox for get geolocation</li><li>User doesn't click geolocation checkbox</li>  <li>After click create mood, no geolocation information displayed on mood detail view</li></ol> |
-| Exceptions | N/A |
-| Qualities | <ol><li>Each mood has geolocation field not null when get geolocation</li>  <li>If not check geolocation checkbox, each mood's geolocation field is null and not showing in the views</li></ol> |
+<table>
+<tbody
+<tr>
+<th align="center">Name</th>
+<th align="left">Get Geolocation</th>
+</tr>
+<tr>
+<td align="center">Participating Actors</td>
+<td align="left">Individual user </td>
+</tr>
+<tr>
+<td align="center">Goals</td>
+<td align="left">Add geolocation tag under the mood</td>
+</tr>   
+<tr>
+<td align="center">Triggers</td>
+<td align="left">Request to get current geolocation from implemented API</td>
+</tr>
+<tr>
+<td align="center">Pre-Condition</td>
+<td align="left">On create Mood view, has the checkbox to decide whether get geolocation or not</td>
+</tr>
+<tr>
+<td align="center">Post-Condition</td>
+<td align="left">If checked, show the geolocation under the mood in mood detail view</td>
+</tr>
+<tr>
+<td align="center">Basic Flow</td>
+<td align="left">
+<ol>
+<li>On create mood view, has a clickable checkbox for get geolocation</li>   
+<li>User clicks the check box</li>   <li>After click create mood, has geolocation displayed on mood detail view</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td align="center">Alternate Flows</td>
+<ol>
+<li>On create mood view, has a clickable checkbox for get geolocation</li>
+<li>User doesn't click geolocation checkbox</li>  <li>After click create mood, no geolocation information displayed on mood detail view</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td align="center">Exceptions</td>
+<td align="left">N/A</td>
+</tr>
+<tr>
+<td align="center">Qualities</td>
+<td align="left">
+<ol>
+<li>Each mood has geolocation field not null when get geolocation</li>  
+<li>If not check geolocation checkbox, each mood's geolocation field is null and not showing in the views</li>
+</ol>
+</td>
+</tr>
+</tbody>
+</table>
 
+***
 ####US 06.02.01
 <table>
 <tbody>
@@ -20,34 +69,152 @@
 <th align="left">Mood History Map</th>
 </tr>
 <tr>
-<td align="center">Participating Actors</th>
-<td align="left">Users</th>
+<td align="center">Participating Actors</td>
+<td align="left">Individual user</td>
 </tr>
 <tr>
-<td align="center">Goals </th>
-<td align="left">Map view of the user's mood history for which moods has geolocation field not null</th>
+<td align="center">Goals </td>
+<td align="left">Map view of the user's mood history for which moods has geolocation field not null</td>
 </tr>
 <tr>
-<td align="center">Triggers</th>
-<td align="left">click button in the user's mood history list</th>
+<td align="center">Triggers</td>
+<td align="left">click map button in the user's mood history list view</td>
 </tr>
 <tr>
-<td align="center">Pre-Condition</th>
-<td align="left">Showing mood history in list view</th>
+<td align="center">Pre-Condition</td>
+<td align="left">Showing mood history in list view</td>
 </tr>
 <tr>
-<td align="center">Post-Condition</th>
-<td align="left">Showing mood history in map view for moods have geolocations field not null</th>
+<td align="center">Post-Condition</td>
+<td align="left">Showing mood history in map view for moods have geolocations field not null</td>
 </tr>
 <tr>
-<td align="center">Basic Flow</th>
+<td align="center">Basic Flow</td>
 <td align="left">
 <ol>
 <li>In mood history view, has a clickable map button</li>
 <li>Click on map button</li>
 <li>Transfer to map view shows all moods that have geolocation field filled</li>
 </ol>
-</th>
+</td>
+</tr>
+<tr>
+<td align="center">Alternate Flows</td>
+<td align="left">N/A</td>
+</tr>
+<tr>
+<td align="center">Exceptions</td>
+<td align="left">N/A</td>
+</tr>
+<tr>
+<td align="center">Qualities</th>
+<td align="left">
+<ol>
+<li>Only the current user's mood geolocations are able to show on the map</li>
+<li>View transfer must be fast enough for large amount of mood history</li>
+<li>When hover on a mood geolocation, shows the emotional states</li>
+</ol>
+</td>
+</tr>
+</tbody>
+</table>
+
+***
+####US 06.03.01
+<table>
+<tbody>
+<tr>
+<th align="center">Name</th>
+<th align="left">Mood DashBoard Map View</th>
+</tr>
+<tr>
+<td align="center">Participating Actors</td>
+<td align="left">Users</td>
+</tr>
+<tr>
+<td align="center">Goals</td>
+<td align="left">Every user can see a map of other users' current moods on this DashBoard map view</td>
+</tr>
+<tr>
+<td align="center">Triggers</td>
+<td align="left">Click the map button in the user's mood dashboard list</td>
+</tr>
+<tr>
+<td align="center">Pre-Condition</td>
+<td align="left">Showing all moods includes other uses' moods in a list view</td>
+</tr>
+<tr>
+<td align="center">Post-Condition</td>
+<td align="left">Showing all moods includes other uses' moods in a map view if a mood has geolocation field not null</td>
+</tr>
+<tr>
+<td align="center">Basic Flow</td>
+<td align="left">
+<ol>
+<li>In mood dashboard list, has a clickable map button</li>
+<li>Click on map button</li>
+<li>Transfer to map view shows all users' moods that have geolocation field filled</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td align="center">Alternate Flows</td>
+<td align="left">N/A</td>
+</tr>
+<tr>
+<td align="center">Exceptions</td>
+<td align="left">N/A</td>
+</tr>
+<tr>
+<td align="center">Qualities</td>
+<td align="left">
+<ol>
+<li>All users' Mood geolocations are able to show on the map</li>
+<li>View transfer must be fast enough for large amount of mood history</li>
+<li>When hover on a mood geolocation, shows the emotional states and username</li>
+</ol>
+</td>
+</tr>
+</tbody>
+</table>
+
+***
+####US 06.04.01
+<table>
+<tbody>
+<tr>
+<th align="center">Name</th>
+<th align="left">Recent Mood Map View</th>
+</tr>
+<tr>
+<td align="center">Participating Actors</td>
+<td align="left">Users</td>
+</tr>
+<tr>
+<td align="center">Goals</td>
+<td align="left">Every user can see a filtered map of other users' recent moods which are within 5 km of my current location</td> </td>
+</tr>
+<tr>
+<td align="center">Triggers</td>
+<td align="left">Click the recent button in the mood dashboard map view</td>
+</tr>
+<tr>
+<td align="center">Pre-Condition</td>
+<td align="left">Showing all moods includes other uses' moods in a map view if a mood has geolocation field not null</td>
+</tr>
+<tr>
+<td align="center">Post-Condition</td>
+<td align="left">Only shows the moods that are recent (created within 1 day) and within 5 km of my current location</td>
+</tr>
+<tr>
+<td align="center">Basic Flow</td>
+<td align="left">
+<ol>
+<li>In mood dashboard map view, has a clickable recent button</li>
+<li>Click on recent button</li>
+<li>Filter moods in the map view shows most recent moods which are created within 1 day and within 5 km of my current location</li>
+</ol>
+</td>
 </tr>
 <tr>
 <td align="center">Alternate Flows</th>
@@ -61,14 +228,16 @@
 <td align="center">Qualities</th>
 <td align="left">
 <ol>
-<li>Mood geolocations are able to show on the map</li>
+<li>Only users' Mood geolocations that are recent(1 day old and within 5km distance) should be shown on the map</li>
 <li>View transfer must be fast enough for large amount of mood history</li>
-<li>When hover on a mood geolocation, shows the emotional states</li>
+<li>When hover on a mood geolocation, shows the emotional states and username</li>
 </ol>
 </th>
 </tr>
 </tbody>
 </table>
+
+
 
 
 
