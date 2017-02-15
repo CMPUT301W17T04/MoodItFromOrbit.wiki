@@ -1,9 +1,12 @@
 ###Other Details
-| Name          | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| Participating Actors      | right-aligned | $1600 |
-| Goals      | centered      |   $12 |
-| Triggers | are neat      |    $1 |
-| Triggers | are neat      |    $1 |
-| Triggers | are neat      |    $1 |
-| Triggers | are neat      |    $1 |
+| Name          | Are           |
+| ------------- |:-------------:| 
+| Participating Actors      | right-aligned | 
+| Goals      | centered      |  
+| Triggers | are neat      | 
+| Pre-condition | are neat      |  
+| post-condition | are neat      |  
+| Basic Flow | are neat      |  
+| Alternate Flows | are neat      |  
+| Exceptions | are neat      |  
+| Qualities | are neat      |  
