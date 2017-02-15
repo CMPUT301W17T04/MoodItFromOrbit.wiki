@@ -1,9 +1,9 @@
 # US 05.01.01
 |       NAME         |      GET FOLLOW       |
 | ------------------ |:---------------------:|
-|Participating Actors|               |
-|      Goals         |               |
-|    Triggers        |               |
+|Participating Actors|          Users        |
+|      Goals         |Let another participant to follow their most recent mood event.|
+|     Triggers       |               |
 |   Pre-Condition    |               |
 |   Post-Condition   |               |
 |    Basic Flow      |               |
