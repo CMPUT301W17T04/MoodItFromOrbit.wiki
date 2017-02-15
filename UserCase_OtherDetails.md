@@ -1,5 +1,5 @@
 ###Other Details
-
+|            |     |
 | ------------- |:-------------:|
 | Name          | Are   |
 | Participating Actors      | right-aligned | 
