@@ -1,6 +1,6 @@
 ###Other Details
 
-Alt-H1
+
 ======
 
 |            |     |
