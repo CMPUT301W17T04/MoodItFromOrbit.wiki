@@ -39,6 +39,7 @@
 </tr>
 <tr>
 <td align="center">Alternate Flows</td>
+<td align="left">
 <ol>
 <li>On create mood view, has a clickable checkbox for get geolocation</li>
 <li>User doesn't click geolocation checkbox</li>  <li>After click create mood, no geolocation information displayed on mood detail view</li>
