@@ -10,7 +10,7 @@
 | Basic Flow | <ol><li>On create mood view, has a clickable checkbox for get geolocation</li>   <li><ul><li>User clicks the check box</li>   <li>After click create mood, has geolocation displayed on mood detail view</li></ul></li>   <li><ul><li>User doesn't click geolocation checkbox  <li>after click create mood, no geolocation information displayed on mood detail view</li></ul></li> |
 | Alternate Flows | N/A |
 | Exceptions | N/A |
-| Qualities | 1. Each mood has geolocation field not null when get geolocation  2. If not check geolocation checkbox, each mood's geolocation field is null and not showing in the views |
+| Qualities | <ol><li>Each mood has geolocation field not null when get geolocation</li>  <li>If not check geolocation checkbox, each mood's geolocation field is null and not showing in the views</li> |
 
 
 
