@@ -9,12 +9,10 @@
 |     Triggers       |User choosing the "follow" button|
 |   Pre-Condition    |User knows that which one is the most recent mood|
 |   Post-Condition   |Application displays the most recent mood event in the following list|
-|    Basic Flow      |1. User chooses to open a mood event.
-|                    |2. User clicks Follow to finish.
-|                    |3. The mood event is added into the following list.|
+|    Basic Flow      |1. User chooses to open a mood event. 2. User clicks Follow to finish. 3. The mood event is added into the following list.|
 |   Alternate Flows  |               |
-|     Exceptions     |               |
-|     Qualities      |               | 
+|     Exceptions     |User does not chooses any mood event.|
+|     Qualities      |Able to find that if a mood event is not following successfully.| 
 ---
 # US 05.02.01
 |       NAME         |               |
