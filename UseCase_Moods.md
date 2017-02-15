@@ -6,7 +6,7 @@
 <tbody
 <tr>
 <th align="center">Name</th>
-<th align="left">GetUserMood</th>
+<th align="left">AddUserMood</th>
 </tr>
 <tr>
 <td align="center">Participating Actors</td>
@@ -35,8 +35,9 @@ situation such as alone/ with a group etc </td>
 <td align="left">
 <ol>
 <li>On create mood view, user chooses add an event</li>   
-<li>User fills out the required and optional information (mood, trigger, social situation)</li>   
-<li>After click create mood, mood event is updated and shown in the mood history screen</li>
+<li>User fills out the required and optional information (mood, trigger, social situation)</li>  
+<li>User clicks Done with finished</li> 
+<li>Mood event is updated and shown in the mood history screen</li>
 </ol>
 </td>
 </tr>
@@ -70,7 +71,7 @@ situation such as alone/ with a group etc </td>
 <tbody>
 <tr>
 <th align="center">Name</th>
-<th align="left">Mood History Map</th>
+<th align="left">MoodStates</th>
 </tr>
 <tr>
 <td align="center">Participating Actors</td>
@@ -78,27 +79,29 @@ situation such as alone/ with a group etc </td>
 </tr>
 <tr>
 <td align="center">Goals </td>
-<td align="left">Map view of the user's mood history for which moods has geolocation field not null</td>
+<td align="left">To allow the user to choose from multiple emotional states (
+anger, confusion, disgust, fear, happiness, sadness, shame, surprise, and more if time allows)</td>
 </tr>
 <tr>
 <td align="center">Triggers</td>
-<td align="left">click map button in the user's mood history list view</td>
+<td align="left">Shown when user creates a mood event</td>
 </tr>
 <tr>
 <td align="center">Pre-Condition</td>
-<td align="left">Showing mood history in list view</td>
+<td align="left">User knows which mood they want to choose</td>
 </tr>
 <tr>
 <td align="center">Post-Condition</td>
-<td align="left">Showing mood history in map view for moods have geolocations field not null</td>
+<td align="left">Displaying users chosen emotional state</td>
 </tr>
 <tr>
 <td align="center">Basic Flow</td>
 <td align="left">
 <ol>
-<li>In mood history view, has a clickable map button</li>
-<li>Click on map button</li>
-<li>Transfer to map view shows all moods that have geolocation field filled</li>
+<li>On create mood view, user chooses add an event</li>
+<li>When filling out mood, a list is given of emotional states and user chooses one</li>
+<li>User clicks Done when finished</li>
+<li>Displays mood in feed</li>
 </ol>
 </td>
 </tr>
@@ -108,15 +111,14 @@ situation such as alone/ with a group etc </td>
 </tr>
 <tr>
 <td align="center">Exceptions</td>
-<td align="left">N/A</td>
+<td align="left"><pre>2 Users emotional state is not there
+2.1 System prompt to enter unique emotional state</pre></td>
 </tr>
 <tr>
 <td align="center">Qualities</th>
 <td align="left">
 <ol>
-<li>Only the current user's mood geolocations are able to show on the map</li>
-<li>View transfer must be fast enough for large amount of mood history</li>
-<li>When hover on a mood geolocation, shows the emotional states</li>
+<li>Fixed number of emotional states with ability for user to enter their unique emotional state </li>
 </ol>
 </td>
 </tr>
