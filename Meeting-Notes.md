@@ -46,6 +46,11 @@ Neil - moods 6 and other details
 Brian - geolocation maps and offline
 Mason - mood following and sharing  
 
+UI - Greg Cameron Brian
+Storyboard - Brian Greg
+
+Release planning - Neil Mason
+
 
 
 
