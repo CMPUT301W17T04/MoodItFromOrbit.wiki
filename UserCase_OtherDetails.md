@@ -1,6 +1,9 @@
 ###Other Details
 | Name          | Are           | Cool  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Participating Actors      | right-aligned | $1600 |
+| Goals      | centered      |   $12 |
+| Triggers | are neat      |    $1 |
+| Triggers | are neat      |    $1 |
+| Triggers | are neat      |    $1 |
+| Triggers | are neat      |    $1 |
