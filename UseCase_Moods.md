@@ -244,4 +244,64 @@ update their information</li>
 </tr>
 </tbody>
 </table>
+***
+####US 01.06.01
+<table>
+<tbody>
+<tr>
+<th align="center">Name</th>
+<th align="left"></th>
+</tr>
+<tr>
+<td align="center">Participating Actors</td>
+<td align="left">Users</td>
+</tr>
+<tr>
+<td align="center">Goals</td>
+<td align="left"></td> </td>
+</tr>
+<tr>
+<td align="center">Triggers</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="center">Pre-Condition</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="center">Post-Condition</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="center">Basic Flow</td>
+<td align="left">
+<ol>
+<li>User views a mood and decides to edit</li>
+<li>Clicks on edit button</li>
+<li>Changes fields</li>
+<li>Clicks Done to save changes</li>
+<li>System updates and displays in feed</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td align="center">Alternate Flows</th>
+<td align="left">N/A</th>
+</tr>
+<tr>
+<td align="center">Exceptions</th>
+<td align="left"></th>
+</tr>
+<tr>
+<td align="center">Qualities</th>
+<td align="left">
+<ol>
+<li>User can change information offline and when internet is connected will
+update their information</li>
+
+</ol>
+</th>
+</tr>
+</tbody>
+</table>
 
