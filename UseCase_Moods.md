@@ -66,7 +66,7 @@ situation such as alone/ with a group etc </td>
 </table>
 
 ***
-####US 01.02.01
+####US 01.02.01 + US 01.03.01
 <table>
 <tbody>
 <tr>
@@ -80,7 +80,7 @@ situation such as alone/ with a group etc </td>
 <tr>
 <td align="center">Goals </td>
 <td align="left">To allow the user to choose from multiple emotional states (
-anger, confusion, disgust, fear, happiness, sadness, shame, surprise, and more if time allows)</td>
+anger, confusion, disgust, fear, happiness, sadness, shame, surprise, and more if time allows) with a unique emoticon and color to identify them.</td>
 </tr>
 <tr>
 <td align="center">Triggers</td>
@@ -92,7 +92,7 @@ anger, confusion, disgust, fear, happiness, sadness, shame, surprise, and more i
 </tr>
 <tr>
 <td align="center">Post-Condition</td>
-<td align="left">Displaying users chosen emotional state</td>
+<td align="left">Displaying users chosen emotional state and emoticon</td>
 </tr>
 <tr>
 <td align="center">Basic Flow</td>
@@ -112,72 +112,13 @@ anger, confusion, disgust, fear, happiness, sadness, shame, surprise, and more i
 <tr>
 <td align="center">Exceptions</td>
 <td align="left"><pre>2 Users emotional state is not there
-2.1 System prompt to enter unique emotional state</pre></td>
+2.1 System prompt to contact development team to add in mood</pre></td>
 </tr>
 <tr>
 <td align="center">Qualities</th>
 <td align="left">
 <ol>
-<li>Fixed number of emotional states with ability for user to enter their unique emotional state </li>
-</ol>
-</td>
-</tr>
-</tbody>
-</table>
-
-***
-####US 01.03.01
-<table>
-<tbody>
-<tr>
-<th align="center">Name</th>
-<th align="left">Mood DashBoard Map View</th>
-</tr>
-<tr>
-<td align="center">Participating Actors</td>
-<td align="left">Users</td>
-</tr>
-<tr>
-<td align="center">Goals</td>
-<td align="left">Every user can see a map of other users' current moods on this DashBoard map view</td>
-</tr>
-<tr>
-<td align="center">Triggers</td>
-<td align="left">Click the map button in the user's mood dashboard list</td>
-</tr>
-<tr>
-<td align="center">Pre-Condition</td>
-<td align="left">Showing all moods includes other uses' moods in a list view</td>
-</tr>
-<tr>
-<td align="center">Post-Condition</td>
-<td align="left">Showing all moods includes other uses' moods in a map view if a mood has geolocation field not null</td>
-</tr>
-<tr>
-<td align="center">Basic Flow</td>
-<td align="left">
-<ol>
-<li>In mood dashboard list, has a clickable map button</li>
-<li>Click on map button</li>
-<li>Transfer to map view shows all users' moods that have geolocation field filled</li>
-</ol>
-</td>
-</tr>
-<tr>
-<td align="center">Alternate Flows</td>
-<td align="left">N/A</td>
-</tr>
-<tr>
-<td align="center">Exceptions</td>
-<td align="left">N/A</td>
-</tr>
-<tr>
-<td align="center">Qualities</td>
-<td align="left">
-<ol>
-<li>All users' Mood geolocations are able to show on the map</li>
-<li>View transfer must be fast enough for large amount of mood history</li>
-<li>When hover on a mood geolocation, shows the emotional states and username</li>
+<li>Fixed number of emotional states with emoticons and colors to uniquely identify them</li>
 </ol>
 </td>
 </tr>
@@ -190,7 +131,7 @@ anger, confusion, disgust, fear, happiness, sadness, shame, surprise, and more i
 <tbody>
 <tr>
 <th align="center">Name</th>
-<th align="left">Recent Mood Map View</th>
+<th align="left">ViewMoodEvent</th>
 </tr>
 <tr>
 <td align="center">Participating Actors</td>
@@ -198,27 +139,26 @@ anger, confusion, disgust, fear, happiness, sadness, shame, surprise, and more i
 </tr>
 <tr>
 <td align="center">Goals</td>
-<td align="left">Every user can see a filtered map of other users' recent moods which are within 5 km of my current location</td> </td>
+<td align="left">For user to be able to see any mood event they choose in their feed</td> </td>
 </tr>
 <tr>
 <td align="center">Triggers</td>
-<td align="left">Click the recent button in the mood dashboard map view</td>
+<td align="left">User clicks on a mood event it will display all details</td>
 </tr>
 <tr>
 <td align="center">Pre-Condition</td>
-<td align="left">Showing all moods includes other uses' moods in a map view if a mood has geolocation field not null</td>
+<td align="left">Knowing whose mood event user wants to view</td>
 </tr>
 <tr>
 <td align="center">Post-Condition</td>
-<td align="left">Only shows the moods that are recent (created within 1 day) and within 5 km of my current location</td>
+<td align="left">Displaying chosen mood event to user</td>
 </tr>
 <tr>
 <td align="center">Basic Flow</td>
 <td align="left">
 <ol>
-<li>In mood dashboard map view, has a clickable recent button</li>
-<li>Click on recent button</li>
-<li>Filter moods in the map view shows most recent moods which are created within 1 day and within 5 km of my current location</li>
+<li>User chooses a mood event from their feed</li>
+<li>System displays mood event with all relevant information</li>
 </ol>
 </td>
 </tr>
@@ -234,9 +174,7 @@ anger, confusion, disgust, fear, happiness, sadness, shame, surprise, and more i
 <td align="center">Qualities</th>
 <td align="left">
 <ol>
-<li>Only users' Mood geolocations that are recent(1 day old and within 5km distance) should be shown on the map</li>
-<li>View transfer must be fast enough for large amount of mood history</li>
-<li>When hover on a mood geolocation, shows the emotional states and username</li>
+<li>///</li>
 </ol>
 </th>
 </tr>
@@ -249,7 +187,7 @@ anger, confusion, disgust, fear, happiness, sadness, shame, surprise, and more i
 <tbody>
 <tr>
 <th align="center">Name</th>
-<th align="left">Recent Mood Map View</th>
+<th align="left">EditMoodEvent</th>
 </tr>
 <tr>
 <td align="center">Participating Actors</td>
@@ -257,27 +195,29 @@ anger, confusion, disgust, fear, happiness, sadness, shame, surprise, and more i
 </tr>
 <tr>
 <td align="center">Goals</td>
-<td align="left">Every user can see a filtered map of other users' recent moods which are within 5 km of my current location</td> </td>
+<td align="left">Allow user to edit any fields of a mood event they previously created</td> </td>
 </tr>
 <tr>
 <td align="center">Triggers</td>
-<td align="left">Click the recent button in the mood dashboard map view</td>
+<td align="left">User clicks edit on a view they are currently viewing</td>
 </tr>
 <tr>
 <td align="center">Pre-Condition</td>
-<td align="left">Showing all moods includes other uses' moods in a map view if a mood has geolocation field not null</td>
+<td align="left">Knowing what mood to change their mood event to</td>
 </tr>
 <tr>
 <td align="center">Post-Condition</td>
-<td align="left">Only shows the moods that are recent (created within 1 day) and within 5 km of my current location</td>
+<td align="left">Displays newly created mood event in feed</td>
 </tr>
 <tr>
 <td align="center">Basic Flow</td>
 <td align="left">
 <ol>
-<li>In mood dashboard map view, has a clickable recent button</li>
-<li>Click on recent button</li>
-<li>Filter moods in the map view shows most recent moods which are created within 1 day and within 5 km of my current location</li>
+<li>User views a mood and decides to edit</li>
+<li>Clicks on edit button</li>
+<li>Changes fields</li>
+<li>Clicks Done to save changes</li>
+<li>System updates and displays in feed</li>
 </ol>
 </td>
 </tr>
@@ -287,86 +227,21 @@ anger, confusion, disgust, fear, happiness, sadness, shame, surprise, and more i
 </tr>
 <tr>
 <td align="center">Exceptions</th>
-<td align="left">N/A</th>
+<td align="left"><pre>4. User chooses to not edit mood event
+4.1 User can click cancel 
+4.2 System will prompt "are you sure?" with options (Yes or No) 
+4.3 System takes user back to feed </pre></th>
 </tr>
 <tr>
 <td align="center">Qualities</th>
 <td align="left">
 <ol>
-<li>Only users' Mood geolocations that are recent(1 day old and within 5km distance) should be shown on the map</li>
-<li>View transfer must be fast enough for large amount of mood history</li>
-<li>When hover on a mood geolocation, shows the emotional states and username</li>
+<li>User can change information offline and when internet is connected will
+update their information</li>
+
 </ol>
 </th>
 </tr>
 </tbody>
 </table>
-
-***
-####US 01.06.01
-<table>
-<tbody>
-<tr>
-<th align="center">Name</th>
-<th align="left">Recent Mood Map View</th>
-</tr>
-<tr>
-<td align="center">Participating Actors</td>
-<td align="left">Users</td>
-</tr>
-<tr>
-<td align="center">Goals</td>
-<td align="left">Every user can see a filtered map of other users' recent moods which are within 5 km of my current location</td> </td>
-</tr>
-<tr>
-<td align="center">Triggers</td>
-<td align="left">Click the recent button in the mood dashboard map view</td>
-</tr>
-<tr>
-<td align="center">Pre-Condition</td>
-<td align="left">Showing all moods includes other uses' moods in a map view if a mood has geolocation field not null</td>
-</tr>
-<tr>
-<td align="center">Post-Condition</td>
-<td align="left">Only shows the moods that are recent (created within 1 day) and within 5 km of my current location</td>
-</tr>
-<tr>
-<td align="center">Basic Flow</td>
-<td align="left">
-<ol>
-<li>In mood dashboard map view, has a clickable recent button</li>
-<li>Click on recent button</li>
-<li>Filter moods in the map view shows most recent moods which are created within 1 day and within 5 km of my current location</li>
-</ol>
-</td>
-</tr>
-<tr>
-<td align="center">Alternate Flows</th>
-<td align="left">N/A</th>
-</tr>
-<tr>
-<td align="center">Exceptions</th>
-<td align="left">N/A</th>
-</tr>
-<tr>
-<td align="center">Qualities</th>
-<td align="left">
-<ol>
-<li>Only users' Mood geolocations that are recent(1 day old and within 5km distance) should be shown on the map</li>
-<li>View transfer must be fast enough for large amount of mood history</li>
-<li>When hover on a mood geolocation, shows the emotional states and username</li>
-</ol>
-</th>
-</tr>
-</tbody>
-</table>
-
-
-
-
-
-
-
-
-
 
