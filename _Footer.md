@@ -1,1 +1,1 @@
-**By Comput 301W17T04
+**By UofA CMPUT 301W17T04
