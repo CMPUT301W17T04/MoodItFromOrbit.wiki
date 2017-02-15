@@ -1,6 +1,5 @@
 ###Other Details
 | Name          | Are           |
-| ------------- |:-------------:| 
 | Participating Actors      | right-aligned | 
 | Goals      | centered      |  
 | Triggers | are neat      | 
