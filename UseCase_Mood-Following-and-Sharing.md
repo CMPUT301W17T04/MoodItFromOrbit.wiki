@@ -3,10 +3,12 @@
 | ------------------ |:---------------------:|
 |Participating Actors|          Users        |
 |      Goals         |Let another participant to follow their most recent mood event.|
-|     Triggers       |               |
-|   Pre-Condition    |               |
-|   Post-Condition   |               |
-|    Basic Flow      |               |
+|     Triggers       |User choosing the "follow" button|
+|   Pre-Condition    |User knows that which one is the most recent mood|
+|   Post-Condition   |Application displays the most recent mood event in the following list|
+|    Basic Flow      |1. User chooses to open a mood event.
+|                    |2. User clicks Follow to finish.
+|                    |3. The mood event is added into the following list.|
 |   Alternate Flows  |               |
 |     Exceptions     |               |
 |     Qualities      |               | 
