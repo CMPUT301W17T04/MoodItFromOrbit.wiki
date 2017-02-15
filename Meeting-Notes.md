@@ -38,8 +38,13 @@ add delete or edit while offline and push when connected
   
 
 
-
-
+  
+Tasks TODO  
+Greg - profile and mood history  
+Cameron - Moods 1-5  
+Neil - moods 6 and other details  
+Brian - geolocation maps and offline
+Mason - mood following and sharing  
 
 
 
