@@ -250,7 +250,7 @@ update their information</li>
 <tbody>
 <tr>
 <th align="center">Name</th>
-<th align="left"></th>
+<th align="left">DeletMoodEvent</th>
 </tr>
 <tr>
 <td align="center">Participating Actors</td>
@@ -258,28 +258,27 @@ update their information</li>
 </tr>
 <tr>
 <td align="center">Goals</td>
-<td align="left"></td> </td>
+<td align="left"></td>For user to delete any moods they created</td>
 </tr>
 <tr>
 <td align="center">Triggers</td>
-<td align="left"></td>
+<td align="left">User click the delete on the view</td>
 </tr>
 <tr>
 <td align="center">Pre-Condition</td>
-<td align="left"></td>
+<td align="left">Knowing what mood the user want to delete</td>
 </tr>
 <tr>
 <td align="center">Post-Condition</td>
-<td align="left"></td>
+<td align="left">Remove the view of the deleted mood</td>
 </tr>
 <tr>
 <td align="center">Basic Flow</td>
 <td align="left">
 <ol>
-<li>User views a mood and decides to edit</li>
-<li>Clicks on edit button</li>
-<li>Changes fields</li>
-<li>Clicks Done to save changes</li>
+<li>User views a mood and decides delete it or not</li>
+<li>Clicks on delete button</li>
+<li>Clicks to ensure the delete action</li>
 <li>System updates and displays in feed</li>
 </ol>
 </td>
@@ -290,7 +289,7 @@ update their information</li>
 </tr>
 <tr>
 <td align="center">Exceptions</th>
-<td align="left"></th>
+<td align="left">N/A</th>
 </tr>
 <tr>
 <td align="center">Qualities</th>
