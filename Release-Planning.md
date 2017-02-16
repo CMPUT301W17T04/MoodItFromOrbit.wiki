@@ -9,12 +9,12 @@ The release plan of major use cases and user stories for project part 4, and for
 ======
 
 **Catalog:**
-* [Part 3](part3)  
+* [Part3](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Release-Planning#Part-3) 
 * [Part 4]()  
 * [Part 5]()  
 
 =====
-part3
+#Part3
 -----
 Due Date: Monday, 27 February 2017, 4:00 PM
 *****
