@@ -14,7 +14,8 @@ The release plan of major use cases and user stories for project part 4, and for
 * [Part 5]()  
 
 =====
-#Part3
+  
+Part3
 -----
 Due Date: Monday, 27 February 2017, 4:00 PM
 *****
