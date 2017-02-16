@@ -8,6 +8,8 @@ Welcome to the MoodItFromOrbit wiki!
 - [Mood Following and Sharing](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/UseCase_Mood-Following-and-Sharing#usecases-for-mood-following-and-sharing)
 - [Geolocation and Maps](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/UseCase_GeolocationAndMaps)
 - [Offline Behavior](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/UseCase_OfflineBehavior)
+
+
 ###User Interface Mockup and Storyboard
 - Interface Mockup
 - Storyboard
