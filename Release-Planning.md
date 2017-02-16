@@ -9,31 +9,67 @@ The release plan of major use cases and user stories for project part 4, and for
 ======
 
 **Catalog:**
-* [Part 3]()  
+* [Part 3](part3)  
 * [Part 4]()  
 * [Part 5]()  
 
 =====
-Part3
+part3
 -----
 Due Date: Monday, 27 February 2017, 4:00 PM
 *****
 Part4
 -----
 Due Date: Monday, 13 March 2017, 4:00 PM
-*****
-
+*****  
+  
+**February 27 -  March 5**  
+  
+US 01.01.01  
+US 01.02.01  
+US 01.03.01  
+US 01.04.01  
+US 01.05.01  
+US 01.06.01  
+US 02.01.01  
+US 02.02.01  
+US 02.03.01  
+US 02.04.01  
+  
+**March 6 - March 13**  
+  
+US 03.01.01  
+US 04.01.01  
+US 04.02.01  
+US 04.03.01  
+US 04.04.01  
+US 06.01.01  
+US 06.02.01  
+US 06.03.01  
+US 06.04.01  
+US 07.01.01  
 
 Part5
 -----
 Due Date: Monday, 3 April 2017, 4:00 PM
-*****
+*****  
+**March 14 - April 3**  
+  
+US 05.01.01  
+US 05.02.01  
+US 05.03.01  
+US 05.04.01  
+US 05.05.01  
+US 05.06.01  
+Wow Factor  
 
 
-Brian
-Cameron
-Greg
-Mason
-Neil
+Group members:
+====
+Brian  
+Cameron  
+Greg  
+Mason  
+Neil  
 
 
