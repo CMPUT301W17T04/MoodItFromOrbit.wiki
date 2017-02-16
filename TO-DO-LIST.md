@@ -34,3 +34,7 @@ has 2 b done
 OFFLINE  
 20.-add delete or edit while offline and push when connected  
 
+
+Details:
+
+
