@@ -9,7 +9,7 @@ The release plan of major use cases and user stories for project part 4, and for
 ======
 
 **Catalog:**
-* [Part3](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Release-Planning#Part-3) 
+* [Part3](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Release-Planning#Part3) 
 * [Part 4]()  
 * [Part 5]()  
 
