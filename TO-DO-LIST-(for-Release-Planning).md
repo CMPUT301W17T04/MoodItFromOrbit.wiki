@@ -143,3 +143,7 @@ US 07.01.01
 **"Wow" Factor**
 
 * Non-trivial requirement(s) that fit with the app on approval from our TA
+
+-----
+
+=======> Link to Release Planning: [Release Planning](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Release-Planning)
