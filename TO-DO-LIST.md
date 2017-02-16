@@ -94,45 +94,49 @@ US 04.04.01
 * As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.  
   
   
-Mood Following and Sharing
+**Mood Following and Sharing**
 
 US 05.01.01
-As a participant, I want to ask another participant to follow their most recent mood event.
+* As a participant, I want to ask another participant to follow their most recent mood event.
 
 US 05.02.01
-As a participant, I want to grant another participant permission to follow my most recent mood event.
+* As a participant, I want to grant another participant permission to follow my most recent mood event.
 
 US 05.03.01
-As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
+* As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
 
 US 05.04.01
-As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week.
+* As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week.
 
 US 05.05.01
-As a participant, I want to filter my mood following list to show only mood events with a particular emotional state.
+* As a participant, I want to filter my mood following list to show only mood events with a particular emotional state.
 
 US 05.06.01
-As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.
+* As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.
 
 
 
-Geolocation and Maps
+**Geolocation and Maps**
 
 US 06.01.01
-As a participant, I want to optionally attach my current location to a mood event.
+* As a participant, I want to optionally attach my current location to a mood event.
 
 US 06.02.01
-As a participant, I want to see a map of the mood events (showing their emotional states) from my filtered mood history list (that have locations).
+* As a participant, I want to see a map of the mood events (showing their emotional states) from my filtered mood history list (that have locations).
 
 US 06.03.01
-As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).
+* As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).
 
 US 06.04.01
-As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.
+* As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.
 
 
 
-Offline Behavior
+**Offline Behavior**
 
 US 07.01.01
-As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.
+* As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.
+
+**"Wow" Factor**
+
+* Non-trivial requirement(s) that fit with the app on approval from our TA
