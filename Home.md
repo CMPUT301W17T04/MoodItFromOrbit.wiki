@@ -11,8 +11,8 @@ Welcome to the MoodItFromOrbit wiki!
 
 
 ###User Interface Mockup and Storyboard
-- Interface Mockup
-- Storyboard
+- [Interface Mockup](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Interface_Mockup)
+- [Storyboard](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/StoryBoard)
 
 ###Glossary
 - [Glossary](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Glossary)
