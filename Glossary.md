@@ -4,7 +4,8 @@
 Definitions of User
 ------
   
-* **User(computing)**: A user is a person who uses a computer or network service. Users generally use a system or a software product without the technical expertise required to fully understand it.Power users use advanced features of programs, though they are not necessarily capable of computer programming and system administration.  ====> **From Wikipedia**:[User](https://en.wikipedia.org/wiki/User_(computing))  
+* **User(computing)**: A user is a person who uses a computer or network service. Users generally use a system or a software product without the technical expertise required to fully understand it.Power users use advanced features of programs, though they are not necessarily capable of computer programming and system administration.  
+=========> **From Wikipedia**:[User](https://en.wikipedia.org/wiki/User_(computing))  
 * **Actor**: See Participating Actor.  
 * **End-User**: A person who is going to be directly using a product.   
 * **Participating Actor**: A role that is involved in the task for a use case.  
