@@ -3,7 +3,7 @@
 
 The release plan of major use cases and user stories for project part 4, and for project part 5 later. This plan will likely evolve and should be maintained up-to-date in the team wiki. This will be used to help track progress on completing the requirements.  
 ***
-======> For the US details, please check: 
+=======> For the US details, please check: 
 [To Do List](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/TO-DO-LIST)
 
 ======
