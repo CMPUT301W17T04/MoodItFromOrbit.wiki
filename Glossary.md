@@ -15,3 +15,9 @@ as the end-user.
 through an intermediary.  
 * **Tertiary User**: A person who will be affected by the use of the product or makes
 decisions about the product.  
+
+------
+******
+Other Definitions
+------
+* **Feed**: user accessible data format where most recently updated information and events are displayed.
