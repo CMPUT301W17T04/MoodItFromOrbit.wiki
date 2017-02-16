@@ -1,1 +1,16 @@
-* 
+**Word Definitions and Domains**
+------
+******
+Definitions of User
+------
+  
+* **User(computing)**: A user is a person who uses a computer or network service. Users generally use a system or a software product without the technical expertise required to fully understand it.Power users use advanced features of programs, though they are not necessarily capable of computer programming and system administration.  ====> **From Wikipedia**:[User](https://en.wikipedia.org/wiki/User_(computing))  
+* **Actor**: See Participating Actor.  
+* **End-User**: A person who is going to be directly using a product.   
+* **Participating Actor**: A role that is involved in the task for a use case.  
+* **Primary User**: A person who is going to be directly using a product. Also known
+as the end-user.  
+* **Secondary User**: A person who will occasionally use a product or who uses it
+through an intermediary.  
+* **Tertiary User**: A person who will be affected by the use of the product or makes
+decisions about the product.  
