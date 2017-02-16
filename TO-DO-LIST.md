@@ -1,7 +1,8 @@
 #TO DO LIST(FIRST)
 =====
 
-Link to Release Planning: [Release Planning]()
+=======> Link to Release Planning: [Release Planning](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Release-Planning)
+
 Summary:
 =====
 
