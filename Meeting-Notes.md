@@ -43,7 +43,7 @@ Tasks TODO
 Greg - profile and mood history  
 Cameron - Moods 1-5  
 Neil - moods 6 and other details  
-Brian - geolocation maps and offline
+Brian - geolocation maps and offline  
 Mason - mood following and sharing  
 
 UI - Greg Cameron Brian
