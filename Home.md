@@ -7,6 +7,7 @@ Welcome to the MoodItFromOrbit wiki!
 - [Other Details](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/UserCase_OtherDetails)
 - [Geolocation and Maps](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/UseCase_GeolocationAndMaps)
 - [Offline Behavior](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/UseCase_OfflineBehavior)
+- [Mood Following and Sharing](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/UseCase_Mood-Following-and-Sharing#usecases-for-mood-following-and-sharing)
 
 ###Glossary
 - [Glossary](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Glossary)
