@@ -4,3 +4,5 @@
 
 **Initial version:**
 [[https://github.com/CMPUT301W17T04/MoodItFromOrbit/blob/master/doc/UI.png]]
+
+https://github.com/CMPUT301W17T04/MoodItFromOrbit/blob/master/doc/UI.png
