@@ -76,7 +76,7 @@
 |   Pre-Condition    |At least one mood event is posted with reason,and the user type some word in the input line|
 |   Post-Condition   |The list can shows all of the particular reason of mood events |
 |    Basic Flow      |1.open the following list 2.click the "Filter" button and type a word in input line 3.Application shows the selected list of reasons|
-|   Alternate Flows  |       N/A        |
+|   Alternate Flows  |Waiting for the system to read and to affirm the correct given word.|
 |     Exceptions     |Can not find at least one reason of the mood event with the inputted word|
 |     Qualities      |1.The selected events be ordered by date and time. 2.There should have some notification if there can not find any satisfactory mood events 3. The "Filter" button can also filter the list by some other requirements| 
 ---
