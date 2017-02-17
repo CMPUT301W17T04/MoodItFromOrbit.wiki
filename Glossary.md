@@ -22,6 +22,8 @@ decisions about the product.
 ******
 Other Definitions
 ------
+* **App**: an application, especially as downloaded by a user to a mobile device.
 * **Feed**: User accessible data format where most recently updated information and events are displayed.
 * **Mood Event**: Object containing mood information
 * **Dashboard**: Displays the moods of people the user is following
+* **Sytem**: a set of connected things or parts forming a complex whole, in particular the app.
