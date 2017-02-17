@@ -5,16 +5,16 @@
 
 |                        |              |
 | -----------------------|:-------------:|
-| Name                   | ExplanReason   |
+| Name                   | ExplainReason   |
 | Participating Actors   | Users          | 
-| Goals                  | express a reason for mood by using words/characters      
-| Triggers               | if the user want to add reason     | 
-| Pre-condition          | after the customer done the mood   |  
-| post-condition         | Explanation already added          |  
-| Basic Flow             | Customer has the idea to commit the reason|  
-| Alternate Flows        | N/A      |  
-| Exceptions             | Customer overwrites the characters     |  
-| Qualities              |The reason for the mood should be less than 3 words or 20 characters (\)or use the Photograph|  
+| Goals                  | Express a reason for mood by using words/characters within a textual input when create a new mood      
+| Triggers               | When create new mood, displays a inputtable textual box allows user to implement reasons (comments), and can be submitted as comment field for this mood object after pressing "done" button     | 
+| Pre-condition          | In the CreateMood view, has a comment box available to input "reasons or comments" |  
+| post-condition         | Jumps to Mood dashboard view, has the new mood displayed in the mood list.          |  
+| Basic Flow             | <ol align="left"><li>Click "add Mood" in the dropdown menu in mood dashboard to access "create mood" view</li>  <li>In create mood view, input comment or reasons in the comment box</li>   <li>Press "Done" button at bottom to post the information</li></ol> |  
+| Alternate Flows        | <ol align="left"><li>Click "profile" view</li>   <li>press a specific mood in the mood list</li>   <li>Jumps to detail view of the mood, has the comment textual box editable</li>   <li>Edit the comment and press "update" button to post the information</li></ol>     |  
+| Exceptions             | TextTooLongExceptionsText: length have to be limited to be less than 20 characters or 3 words    |  
+| Qualities              | <ol align="left"><li>The reason for the mood should be less than 3 words or 20 characters</li>   <li>Mood can be empty or filled</li></ol> |  
 
 
 ======
