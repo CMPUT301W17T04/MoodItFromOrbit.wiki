@@ -3,4 +3,4 @@
 ##Interface Mockup
 
 **Initial version:**
-[[https://github.com/CMPUT301W17T04/MoodItFromOrbit/blob/master/doc/InterfaceMockup.jpg]]
+[[https://github.com/CMPUT301W17T04/MoodItFromOrbit/blob/master/doc/UI.png]]
