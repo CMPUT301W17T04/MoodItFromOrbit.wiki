@@ -59,7 +59,7 @@
 | Participating Actors   | User | 
 | Goals                  | Set mood even to be show how many people User is with    |  
 | Triggers               | User posts mood and wants to share how many people they are with     | 
-| Pre-condition          | Be on Dashboard |  
+| Pre-condition          | App is open on dashboard |  
 | post-condition         | New mood shows how many people User was with    |  
 | Basic Flow             | <ol align="left"><li>Users selects Add Mood from dropdown menu</li><li>User enters mood information<\li><li>User can select type of group they are with from the dropdown menu Group</li><li>User presses done</li><li>System creates new mood event that has the type of group they are with<\li>|    
 | Qualities              | The dropdown menu should display quickly | 
