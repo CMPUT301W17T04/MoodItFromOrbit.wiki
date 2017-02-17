@@ -1,4 +1,5 @@
 [Return Home](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki)
 
 ##Storyboard
-**Initial version
+**Initial version**
+[[https://github.com/CMPUT301W17T04/MoodItFromOrbit/blob/master/doc/Storyboard.jpg]]
