@@ -23,3 +23,4 @@ Other Definitions
 ------
 * **Feed**: user accessible data format where most recently updated information and events are displayed.
 * **Mood Event**: Object containing mood information
+* **Dashboard**: displays the moods of people the user is following
