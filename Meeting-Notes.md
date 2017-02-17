@@ -12,7 +12,7 @@ TODO
   
 MOOD EVENT  
 5.-reason why the mood -brief text  
-6.-upload a photo under 65000 bytes  
+6.-upload a photo under 65536 bytes  
 7.-specify social situation (alone,with a person,crowd, etc, variables you can choose)  
   
 8.-unique usernames   
