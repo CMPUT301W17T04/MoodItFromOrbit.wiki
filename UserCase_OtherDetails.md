@@ -5,7 +5,7 @@
 
 |                        |              |
 | -----------------------|:-------------:|
-| Name                   | ExplainReason   |
+| Name                   | TextReason   |
 | Participating Actors   | Users          | 
 | Goals                  | Express a reason for mood by using words/characters within a textual input when create a new mood      
 | Triggers               | When create new mood, displays a inputtable textual box allows user to implement reasons (comments), and can be submitted as comment field for this mood object after pressing "done" button     | 
@@ -24,13 +24,13 @@
 | -----------------------|:-------------:|
 | Name                   | PhotoReason   |
 | Participating Actors   | Users          | 
-| Goals                  | express a reason for mood by using photograph         |  
-| Triggers               | if the user want to add reason     | 
-| Pre-condition          | While the customer choose not express the mood reason by using words   |  
-| post-condition         | Photograph option is chosen and uploaded          |  
-| Basic Flow             | Customer has the idea to commit the reason  |  
-| Alternate Flows        | N/A      |  
-| Exceptions             | Customer commits a photograph which is larger than limit     |
+| Goals                  | Express a reason for mood by uploading a photograph when creating a new mood or editing an existing mood       |  
+| Triggers               | Press upload button below comment box to trigger image upload   | 
+| Pre-condition          | In the CreateMood view, has upload button below comment box  |  
+| post-condition         | Jumps to Mood-dashboard view, also has uploaded photograph displayed in MoodDetail view  |
+| Basic Flow             | <ol align="left"><li>Click "add Mood" in the dropdown menu in mood dashboard to access "create mood" view</li>  <li>In create mood view, click upload button below comment box to upload a photograph</li>   <li>Press "Done" button at bottom to post the information</li></ol>  |  
+| Alternate Flows        | <ol align="left"><li>Click "profile" view</li>   <li>press a specific mood in the mood list</li>   <li>Jumps to detail view of the mood, has the upload button clickable</li>   <li>Edit the comment by uploading a new image and press "update" button to post the information</li></ol>      |  
+| Exceptions             | Customer commits a photograph which is larger than limit. See next use case!     |
 | Qualities              | The photograph size should be less than 65536 bytes | 
 
 
@@ -42,18 +42,18 @@
 | Name                   | PhotoLimit   |
 | Participating Actors   | administrator | 
 | Goals                  | Limit the size of the photograph which user uploaded      |  
-| Triggers               | if the user photograph uploaded     | 
-| Pre-condition          | The photograph size is too larger   |  
-| post-condition         | The match size photograph is uploaded    |  
-| Basic Flow             | N/A  |  
+| Triggers               | User exception handler to check the uploaded image. If exceeding size limit, abort action and raise exception message     | 
+| Pre-condition          | In createMood view, after choose a local photograph and click upload button   |  
+| post-condition         | If photograph size exceeds limit, raise exception message and abort action in the same view   |  
+| Basic Flow             | <ol align="left"><li>User choose a photograph from local and press upload button</li><li>Try to upload the photograph in a buffer, check the photo size</li><li>If photo size exceeds 65536 bytes: abort uploading action, raise exception message and clear the buffer. If not exceeding the limit, fill the comment field with the image buffer</li>  |  
 | Alternate Flows        | N/A      |  
-| Exceptions             | N/A  |   
+| Exceptions             | PhotoSizeTooLargeException: if photograph size exceeds 65536 bytes, raise exception |   
 | Qualities              | The photograph size should be less than 65536 bytes | 
 
 
 ======
 #### US 02.04.01
-
+####Not done with UI design yet
 |                        |              |
 | -----------------------|:-------------:|
 | Name                   | SocialSituation  |
