@@ -47,25 +47,25 @@
 | Pre-condition          | In createMood view, after choose a local photograph and click upload button   |  
 | post-condition         | If photograph size exceeds limit, raise exception message and abort action in the same view   |  
 | Basic Flow             | <ol align="left"><li>User choose a photograph from local and press upload button</li><li>Try to upload the photograph in a buffer, check the photo size</li><li>If photo size exceeds 65536 bytes: abort uploading action, raise exception message and clear the buffer. If not exceeding the limit, fill the comment field with the image buffer</li>  |  
-| Alternate Flows        | N/A      |  
 | Exceptions             | PhotoSizeTooLargeException: if photograph size exceeds 65536 bytes, raise exception |   
 | Qualities              | The photograph size should be less than 65536 bytes | 
 
 
 ======
 #### US 02.04.01
-####Not done with UI design yet
 |                        |              |
 | -----------------------|:-------------:|
 | Name                   | SocialSituation  |
-| Participating Actors   | Customer | 
-| Goals                  | Give the option for user to choose about their social situation     |  
-| Triggers               | If the mood of user is uploaded     | 
-| Pre-condition          | customer is asked to choose one situation option |  
-| post-condition         | The option is chosen    |  
-| Basic Flow             | Different option   |  
-| Alternate Flows        | N/A      |  
-| Exceptions             | N/A  |   
-| Qualities              | There are different options for user to choose    1.alone   2.with one other person   3.with two to several people  4.with a crowd | 
-
+| Participating Actors   | User | 
+| Goals                  | Set mood even to be show how many people User is with    |  
+| Triggers               | User posts mood and wants to share how many people they are with     | 
+| Pre-condition          | Be on Dashboard |  
+| post-condition         | New mood shows how many people User was with    |  
+| Basic Flow             | <ol align="left">
+<li>Users selects Add Mood from dropdown menu</li>
+<li>User enters mood information<\li>
+<li>User can select type of group they are with from the dropdown menu Group</li>
+<li>User presses done</li>
+<li>System creates new mood event that has the type of group they are with<\li>|    
+| Qualities              | The dropdown menu should display quickly | 
 
