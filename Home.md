@@ -1,5 +1,8 @@
 Welcome to the MoodItFromOrbit wiki!  
 
+###LICENSE
+[[https://github.com/CMPUT301W17T04/MoodItFromOrbit/blob/master/LICENSE.txt]]
+
 ###Notes  
 - [20170214 meeting notes](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Meeting-Notes)
   
