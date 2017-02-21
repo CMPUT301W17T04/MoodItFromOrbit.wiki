@@ -4,7 +4,7 @@ Welcome to the MoodItFromOrbit wiki!
 [[https://github.com/CMPUT301W17T04/MoodItFromOrbit/blob/master/LICENSE.txt]]
 
 ###Notes  
-- [20170214 meeting notes](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Meeting-Notes)
+- [20170214 meeting notes](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/20170214-Meeting-Notes)
 - [20170221 meeting notes](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/20170221-Meeting-Notes)  
 
 ###Use Cases
