@@ -11,8 +11,8 @@ Neil (jcao5)
 - Each member should think about their use cases and come up with corresponding UML diagrams, work with other members if on the same class or interfaces. In the end, members will meet again to combine all diagrams and solve any problems or conflicts
 - Think about what classes we need and what interfaces and relations we should have
 - Start to code  class models and interfaces. Focusing more on the Unit testings we learned in lab 6. Write unit test for our model classes even the classes are not complete yet
-**(add more here)**
-- We should have Mood class, mood class，moodlist class for unit testing ...
+
+- We should have Mood class, mood class，moodlist class for unit testing ...**(add more here)**
 
 ###Work Split
 - UML class diagram based on each member's use cases. Work together if have connected relations and interfaces
