@@ -12,7 +12,7 @@ Neil (jcao5)
 - Think about what classes we need and what interfaces and relations we should have
 - Start to code  class models and interfaces. Focusing more on the Unit testings we learned in lab 6. Write unit test for our model classes even the classes are not complete yet
 
-- We should have Mood class, mood class，moodlist class for unit testing ...**(add more here)**
+- We should have Mood class, User class (each user can log in and have lists of moods, followers, followings), mood class，moodlist class for unit testing, following class, two major interfaces (dashboard, moodHistory), other interfaces for example: profile page, other user's profile page, map pages, mood detail pages ...**(add more here)**
 
 ###Work Split
 - UML class diagram based on each member's use cases. Work together if have connected relations and interfaces
