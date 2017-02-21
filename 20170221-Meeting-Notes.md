@@ -18,6 +18,6 @@ Neil (jcao5)
 - UML class diagram based on each member's use cases. Work together if have connected relations and interfaces
 - Cameron: write unit test based on mood use cases and functions
 - Greg: write unit test based on profile and history use cases and functions
-- Mason: write unit test based on other details use cases
-- Neil: write unit test based on following and sharing use cases
+- Mason: write unit test based on following and sharing use cases 
+- Neil: write unit test based on other details use cases
 - Brian: write unit test based on Geolocation(map) and offline behavior use cases
