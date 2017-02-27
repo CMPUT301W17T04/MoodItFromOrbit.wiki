@@ -23,6 +23,9 @@ Welcome to the MoodItFromOrbit wiki!
 ###Glossary
 - [Glossary](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Glossary)
 
+###UML Diagram
+- [UML Diagram](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/UML-Diagram)
+
 ###Release Planning 
 - [Release Planning](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Release-Planning)
 - [TO DO LIST](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/TO-DO-LIST-(for-Release-Planning))
