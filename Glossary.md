@@ -33,4 +33,8 @@ Other Definitions
 ******
 COMPETITIVE PRODUCTS
 ------
-* **App**: f
+* **Mood swing**: a social network where real people share real emotions
+* **Twitter**: Feed
+* **Wechat**: Moments in wechat
+* **Instagram**: geolocation with every post
+* **Snapchat**: follower and following
