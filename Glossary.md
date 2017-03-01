@@ -27,3 +27,10 @@ Other Definitions
 * **Mood Event**: Object containing mood information
 * **Dashboard**: Displays the moods of people the user is following
 * **Sytem**: a set of connected things or parts forming a complex whole, in particular the app.
+
+
+------
+******
+COMPETITIVE PRODUCTS
+------
+* **App**: f
