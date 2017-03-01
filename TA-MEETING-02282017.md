@@ -19,3 +19,16 @@ need test data some kind of script to populate the test data
 in case of crash
 
 
+brian / mason / Cameron
+post mood 
+
+greg 
+elastic search
+dashboard
+
+Neil
+add mood functions
+edit mood function
+following and sharing
+model view controller
+
