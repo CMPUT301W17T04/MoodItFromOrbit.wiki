@@ -5,7 +5,7 @@ Cameron uml diagram for moods added emotionalstates class to application
 
 Greg added alot of the classes and included all the variables added to uml and couple test cases for mood history. and added emotion class
 
-Mason part of uml diagram mood list and mood list test and coded Unit test
+Mason did a part of uml diagram for "Sharing and Following" function, added mood list, mood list test and coded Unit test.
 
 
 
