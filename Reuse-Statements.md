@@ -7,3 +7,5 @@ https://developer.android.com/guide/topics/location/strategies.html
 http://stackoverflow.com/questions/494180/java-how-do-i-check-if-a-date-is-within-a-certain-range  
 https://developer.android.com/training/permissions/requesting.html  
 https://developer.android.com/training/appbar/setting-up.html#utility  
+http://www.javacreed.com/gson-deserialiser-example/  
+http://codenav.org/code.html?project=/io/searchbox/jest-droid/0.1.0&path=/Source%20Packages/com.searchly.jestdroid/JestClientFactory.java  
