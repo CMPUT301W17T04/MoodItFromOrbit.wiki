@@ -1,0 +1,9 @@
+Sites Referenced  
+http://stackoverflow.com/questions/33352798/elasticsearch-jest-client-how-to-return-document-id-from-hit  
+http://stackoverflow.com/questions/5248583/how-to-get-a-color-from-hexadecimal-color-string  
+http://stackoverflow.com/questions/6856937/gson-custom-serializer-in-specific-case  
+http://stackoverflow.com/questions/26893796/how-set-emoji-by-unicode-in-android-textview  
+https://developer.android.com/guide/topics/location/strategies.html  
+http://stackoverflow.com/questions/494180/java-how-do-i-check-if-a-date-is-within-a-certain-range  
+https://developer.android.com/training/permissions/requesting.html  
+https://developer.android.com/training/appbar/setting-up.html#utility  
