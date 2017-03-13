@@ -19,7 +19,7 @@ Welcome to the MoodItFromOrbit wiki!
 ###User Interface Mockup and Storyboard
 - [Interface Mockup](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Interface_Mockup)
 - [Storyboard](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/StoryBoard)
-- [The newest UI Diagram]()
+- [The newest UI Diagram](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/NEWEST-UI-Diagram)
 
 ###Glossary
 - [Glossary](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Glossary)
