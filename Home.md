@@ -26,7 +26,7 @@ Welcome to the MoodItFromOrbit wiki!
 
 ###UML Diagram
 - [UML Diagram](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/UML-Diagram)
-- [The newest UML Diagram]()
+- [The newest UML Diagram](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/NEWEST-UML-Diagram)
 
 ###Release Planning 
 - [Release Planning](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki/Release-Planning)
