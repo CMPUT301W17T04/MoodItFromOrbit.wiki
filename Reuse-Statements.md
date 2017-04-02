@@ -9,3 +9,4 @@ https://developer.android.com/training/permissions/requesting.html
 https://developer.android.com/training/appbar/setting-up.html#utility  
 http://www.javacreed.com/gson-deserialiser-example/  
 http://codenav.org/code.html?project=/io/searchbox/jest-droid/0.1.0&path=/Source%20Packages/com.searchly.jestdroid/JestClientFactory.java  
+http://stackoverflow.com/questions/26489079/evenly-spaced-menu-items-on-toolbar  
