@@ -31,7 +31,8 @@ Other Definitions
 * **Follower**: someone who is tracking a particular person, group, organization, etc. on a social media website or application.
 * **Following**: a body of supporters or admirers.
 * **Map**: a diagrammatic representation of an area of land or sea showing physical features, cities, roads, 
-
+* **Mood**: a temporary state of mind or feeling.
+* **Emotion**: a natural instinctive state of mind deriving from one's circumstances, mood, or relationships with others.
 
 
 ------
