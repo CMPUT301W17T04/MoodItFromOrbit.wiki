@@ -20,3 +20,5 @@ http://www.javacreed.com/gson-deserialiser-example/
 http://codenav.org/code.html?project=/io/searchbox/jest-droid/0.1.0&path=/Source%20Packages/com.searchly.jestdroid/JestClientFactory.java  
 
 http://stackoverflow.com/questions/26489079/evenly-spaced-menu-items-on-toolbar  
+
+http://stackoverflow.com/questions/16954109/reduce-the-size-of-a-bitmap-to-a-specified-size-in-android  
