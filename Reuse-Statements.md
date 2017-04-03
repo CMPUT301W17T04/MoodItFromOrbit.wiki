@@ -22,3 +22,5 @@ http://codenav.org/code.html?project=/io/searchbox/jest-droid/0.1.0&path=/Source
 http://stackoverflow.com/questions/26489079/evenly-spaced-menu-items-on-toolbar  
 
 http://stackoverflow.com/questions/16954109/reduce-the-size-of-a-bitmap-to-a-specified-size-in-android  
+
+http://stackoverflow.com/questions/2115758/how-do-i-display-an-alert-dialog-on-android  
