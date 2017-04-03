@@ -1,4 +1,6 @@
-Welcome to the MoodItFromOrbit wiki!  
+Welcome to the MoodItFromOrbit wiki! 
+###Video demo
+- [Moods and Profile](https://www.youtube.com/watch?v=jWECBByhmZ4&feature=youtu.be) 
 
 ###LICENSE
 [[https://github.com/CMPUT301W17T04/MoodItFromOrbit/blob/master/LICENSE.txt]]
