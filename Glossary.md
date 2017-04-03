@@ -1,4 +1,4 @@
-[Return Home](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki)
+[Return Home](https://github.com/CMPUT301W17T04/MoodItFromOrbit/wiki)  
 **Word Definitions and Domains**
 ------
 ******
