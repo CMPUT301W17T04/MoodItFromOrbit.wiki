@@ -26,7 +26,12 @@ Other Definitions
 * **Feed**: User accessible data format where most recently updated information and events are displayed.
 * **Mood Event**: Object containing mood information
 * **Dashboard**: Displays the moods of people the user is following
-* **Sytem**: a set of connected things or parts forming a complex whole, in particular the app.
+* **System**: a set of connected things or parts forming a complex whole, in particular the app.
+* **Request**: an act of asking politely or formally for something.
+* **Follower**: someone who is tracking a particular person, group, organization, etc. on a social media website or application.
+* **Following**: a body of supporters or admirers.
+* **Map**: a diagrammatic representation of an area of land or sea showing physical features, cities, roads, 
+
 
 
 ------
@@ -38,3 +43,4 @@ COMPETITIVE PRODUCTS
 * **Wechat**: Moments in wechat
 * **Instagram**: geolocation with every post
 * **Snapchat**: follower and following
+* **Youtube**: UI design
