@@ -11,3 +11,9 @@ fmao1(mason)
 updated the final version of UML diagram  
 did all of the new UserStory  
 and did the part of filter function  
+
+gdbaker  
+added the following and accepting requests functionality  
+added offline functionality  
+helped to modify the UI  
+fixed some errors from the previous use cases  
