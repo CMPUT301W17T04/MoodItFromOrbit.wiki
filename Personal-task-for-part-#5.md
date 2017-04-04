@@ -8,4 +8,6 @@ all of the wow factor and use case for wow factor
 
 
 fmao1(mason)  
-update the UML 
+updated the final version of UML diagram
+did all of the new UserStory
+and did the part of filter function  
