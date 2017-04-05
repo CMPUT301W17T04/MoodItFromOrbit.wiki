@@ -19,6 +19,6 @@ helped to modify the UI
 fixed some errors from the previous use cases  
 
 jcao5
-add some of the follow part of the program 
-add some unit tests 
-Make the new mockup 
+add some of the follow part of the program    
+add some unit tests    
+Make the new mockup    
