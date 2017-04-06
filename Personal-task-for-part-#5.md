@@ -23,7 +23,7 @@ add some of the follow part of the program.
 add some unit tests.     
 Make the new mockup.   
 
-blu1
+blu1  
 Created EditMood UI and functionality   
 Implemented Filter function for Profile page, Dashboard page, Map page  
 Added map functionality for both Dashboard and Profile  
