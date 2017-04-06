@@ -24,7 +24,7 @@ add some unit tests.
 Make the new mockup.   
 
 blu1
-Created EditMood UI and functionality 
-Implemented Filter function for Profile page, Dashboard page, Map page
-Added map functionality for both Dashboard and Profile
-Created a lot of UI and intent tests
+Created EditMood UI and functionality   
+Implemented Filter function for Profile page, Dashboard page, Map page  
+Added map functionality for both Dashboard and Profile  
+Created a lot of UI and intent tests  
