@@ -21,4 +21,10 @@ fixed some errors from the previous use cases
 jcao5    
 add some of the follow part of the program.    
 add some unit tests.     
-Make the new mockup.    
+Make the new mockup.   
+
+blu1
+Created EditMood UI and functionality 
+Implemented Filter function for Profile page, Dashboard page, Map page
+Added map functionality for both Dashboard and Profile
+Created a lot of UI and intent tests
